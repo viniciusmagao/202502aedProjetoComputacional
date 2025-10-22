@@ -1,0 +1,8 @@
+REGISTRO DE CONSULTAS___________________
+protocolo: 1
+----------------------------------------
+nome: Vini
+especialidade: Otorrino
+data: 01012025
+hora: 1130
+----------------------------------------
